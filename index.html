@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>助眠老马 · 睡不着的时候，老马陪你慢慢睡</title>
+  <meta name="description" content="助眠老马是一个睡前陪伴向内容 IP：用慢一点的声音、几个简单的方法和 4-7-8 呼吸练习，陪你把今天放下，慢慢入睡。" />
+  <meta name="theme-color" content="#071216" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="助眠老马 · 睡不着的时候，老马陪你慢慢睡" />
+  <meta property="og:description" content="夜深了，脑子还停不下来？不讲大道理，不催你睡着。老马陪你慢慢把今天放下。" />
+  <meta property="og:url" content="https://energymhm-svg.github.io/laoma/" />
+  <meta property="og:image" content="https://energymhm-svg.github.io/laoma/assets/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/style.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <!-- ===================== HERO ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="助眠老马 首页">
+        <span class="brand-mark" aria-hidden="true">马</span>
+        <span>助眠老马</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#about">关于老马</a>
+        <a href="#breathe">今晚练习</a>
+        <a href="#methods">助眠方法</a>
+        <a href="#night">老马夜话</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <a class="header-cta" href="#breathe">开始放松</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <canvas id="night" aria-hidden="true"></canvas>
+      <div class="container hero-inner">
+        <p class="hero-eyebrow">SLEEP WITH LAO MA</p>
+        <h1 id="hero-title">助眠老马</h1>
+        <p class="hero-tag">夜深了，脑子还停不下来？</p>
+        <p class="hero-lead">老马不讲大道理，也不催你睡着。只想用慢一点的声音和几个简单的方法，陪你等到睡意自己来。</p>
+        <div class="hero-actions">
+          <a class="btn btn-amber" href="#breathe">开始今晚的呼吸练习</a>
+          <a class="btn btn-outline-light" href="#about">认识老马</a>
+        </div>
+      </div>
+      <div class="container hero-foot">
+        <span class="scroll-cue"><i aria-hidden="true"></i>往下滑，让身体先慢下来</span>
+        <span>每晚 22:00 · 老马夜话</span>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section section-light" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <p class="eyebrow reveal">ABOUT · 关于老马</p>
+        <h2 class="section-title reveal" id="about-title">一个不太会催你睡觉的<br>助眠搭子</h2>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p class="reveal">老马是个在夜里说话很慢的人。白天，他和大家一样忙；到了晚上，他习惯把声音放低，陪那些还醒着的人聊几句。</p>
+            <p class="reveal">做「助眠老马」这个 IP，是因为身边有太多人：身体已经躺下了，脑子还在开会。老马帮不上什么大忙，只能做三件小事——把今天放下，把注意力带回来，把灯关掉。</p>
+            <blockquote class="about-quote reveal">
+              「睡不着不是你的错。<br>今晚，先不用努力。」
+              <span class="about-sign">—— 老马</span>
+            </blockquote>
+          </div>
+          <aside class="principles reveal" aria-label="老马的三条原则">
+            <h3>老马的三条原则</h3>
+            <div class="principle">
+              <h4>声音慢一点</h4>
+              <p>语速、呼吸、节奏，都比白天慢半拍。</p>
+            </div>
+            <div class="principle">
+              <h4>道理少一点</h4>
+              <p>不讲焦虑大道理，只给你当下能做的一小步。</p>
+            </div>
+            <div class="principle">
+              <h4>不评判你</h4>
+              <p>睡不着就睡不着。老马不催，也不走。</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BREATHE ===================== -->
+    <section class="section section-dark" id="breathe" aria-labelledby="breathe-title">
+      <div class="container">
+        <p class="eyebrow reveal">TONIGHT · 今晚先做一件事</p>
+        <h2 class="section-title reveal" id="breathe-title">跟着老马，做一轮<br>4-7-8 呼吸</h2>
+        <div class="breathe-grid">
+          <div class="breath reveal">
+            <div class="breath-stage">
+              <div class="breath-circle" id="breathCircle" aria-hidden="true">
+                <span class="breath-phase" id="breathPhase">准备好了吗</span>
+                <span class="breath-count" id="breathCount">4·7·8</span>
+              </div>
+            </div>
+            <div class="breath-controls">
+              <button class="btn btn-amber" id="breathToggle" type="button">开始练习</button>
+              <button class="btn btn-ghost-light" id="breathReset" type="button">重置</button>
+            </div>
+            <p class="breath-meta" aria-live="polite">已完成 <span id="breathCycles">0</span> / 4 轮</p>
+          </div>
+
+          <div class="breathe-copy">
+            <p class="section-lead reveal">不用做到标准，也不用闭眼硬撑。跟着圆圈走：吸 4 秒、停 7 秒、呼 8 秒，一共做 4 轮。</p>
+            <ol class="breath-steps">
+              <li class="reveal">
+                <span class="step-num">01</span>
+                <div>
+                  <h3>吸气 4 秒</h3>
+                  <p>用鼻子轻轻吸气，肩膀不用用力，让圆圈慢慢变大。</p>
+                </div>
+              </li>
+              <li class="reveal">
+                <span class="step-num">02</span>
+                <div>
+                  <h3>屏息 7 秒</h3>
+                  <p>轻轻停住。如果觉得憋，就提前慢慢呼出来，不用硬撑。</p>
+                </div>
+              </li>
+              <li class="reveal">
+                <span class="step-num">03</span>
+                <div>
+                  <h3>呼气 8 秒</h3>
+                  <p>用嘴慢慢呼气，像把今天轻轻放下，圆圈跟着收回来。</p>
+                </div>
+              </li>
+            </ol>
+            <p class="breath-note reveal">如果头晕或胸闷，马上回到自然呼吸。这个方法只是帮你慢下来，不是考试。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== METHODS ===================== -->
+    <section class="section section-light" id="methods" aria-labelledby="methods-title">
+      <div class="container">
+        <div class="methods-head">
+          <div>
+            <p class="eyebrow reveal">METHODS · 老马的睡前四步</p>
+            <h2 class="section-title reveal" id="methods-title">四个方法，<br>把大脑慢慢关机</h2>
+          </div>
+          <p class="section-lead reveal">都是很小的动作，不用全做。挑一个今晚顺手的就行。</p>
+        </div>
+
+        <div class="methods-grid">
+          <article class="method reveal">
+            <div class="method-top">
+              <span class="method-num">01</span>
+              <span class="method-tag">睡前 2 小时</span>
+            </div>
+            <h3>认知卸载</h3>
+            <p>把没做完的事、明天的计划写在纸上，每条旁边补一个「下一步最小动作」。然后合上本子，放到卧室外面。</p>
+          </article>
+
+          <article class="method reveal">
+            <div class="method-top">
+              <span class="method-num">02</span>
+              <span class="method-tag">白天 / 傍晚</span>
+            </div>
+            <h3>担忧时间</h3>
+            <p>每天固定 15 分钟专门用来担心，专注地想、尽情地写。闹钟一响就停。担忧不是被禁止，而是被安排了时间。</p>
+          </article>
+
+          <article class="method reveal">
+            <div class="method-top">
+              <span class="method-num">03</span>
+              <span class="method-tag">已经躺下</span>
+            </div>
+            <h3>认知洗牌</h3>
+            <p>选一个中性的词，比如「松」，拆成 S-O-N-G。每轮想一个以该字母开头的具体物品，在脑中停留 3 秒，想不出就换下一个字母。</p>
+          </article>
+
+          <article class="method reveal">
+            <div class="method-top">
+              <span class="method-num">04</span>
+              <span class="method-tag">越躺越清醒</span>
+            </div>
+            <h3>15 分钟离床</h3>
+            <p>躺下超过 15 分钟还停不下来，就下床去客厅开盏小灯，不看手机。等眼皮发沉、大脑断片了，再回床上。</p>
+          </article>
+        </div>
+        <p class="method-note reveal">以上内容属睡眠行为调节科普，不替代医疗建议。</p>
+      </div>
+    </section>
+
+    <!-- ===================== NIGHT TALK ===================== -->
+    <section class="section section-dark" id="night" aria-labelledby="night-title">
+      <div class="container">
+        <p class="eyebrow reveal">NIGHT TALK · 老马夜话</p>
+        <h2 class="section-title reveal" id="night-title">今晚，你想听哪一种？</h2>
+        <p class="section-lead reveal">内容正在陆续整理，先从最需要的那种开始。</p>
+        <div class="talk-list">
+          <div class="talk-item reveal">
+            <span class="talk-num">01</span>
+            <h3>睡前电台</h3>
+            <p>把今天的事一件件放下，听老马慢慢说。</p>
+            <span class="talk-badge">每晚 22:00 · 更新中</span>
+          </div>
+          <div class="talk-item reveal">
+            <span class="talk-num">02</span>
+            <h3>晚安卡片</h3>
+            <p>一句话、一张图，存下来发给今晚睡不着的人。</p>
+            <span class="talk-badge">每周更新</span>
+          </div>
+          <div class="talk-item reveal">
+            <span class="talk-num">03</span>
+            <h3>助眠方法拆解</h3>
+            <p>把复杂的睡眠知识，讲成能照做的小步骤。</p>
+            <span class="talk-badge">持续更新</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section section-light" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <p class="eyebrow reveal">FAQ · 常见问题</p>
+        <h2 class="section-title reveal" id="faq-title">你想问的，老马先答了</h2>
+        <div class="faq-list">
+          <details class="reveal">
+            <summary>老马是谁？</summary>
+            <p>助眠老马是一个睡前陪伴向内容 IP：用慢节奏的声音、文字和小练习，陪你把一天收好，再慢慢入睡。</p>
+          </details>
+          <details class="reveal">
+            <summary>一定要睡着才有用吗？</summary>
+            <p>不用。这些练习的目标是让身体先慢下来。睡意不是任务，越不把它当任务，它反而越容易来。</p>
+          </details>
+          <details class="reveal">
+            <summary>为什么躺下以后脑子更吵？</summary>
+            <p>白天没处理完的事，会在安静下来的一刻自动弹回前台。把担忧写下来、给它一个时间或小计划，大脑才会慢慢松开。</p>
+          </details>
+          <details class="reveal">
+            <summary>长期失眠怎么办？</summary>
+            <p>如果连续几周入睡困难，或已经影响白天的工作和生活，请及时去医院睡眠门诊或心理科就诊。本站内容不能替代专业诊断和治疗。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="footer-brand" href="#top" aria-label="回到顶部">
+          <span class="brand-mark" aria-hidden="true">马</span>
+          <span>
+            <strong>助眠老马</strong>
+            <span class="sub">SLEEP WITH LAO MA</span>
+          </span>
+        </a>
+        <nav class="footer-nav" aria-label="页脚导航">
+          <a href="#about">关于老马</a>
+          <a href="#breathe">今晚练习</a>
+          <a href="#methods">助眠方法</a>
+          <a href="#night">老马夜话</a>
+          <a href="#faq">常见问题</a>
+        </nav>
+      </div>
+      <p class="footer-goodnight">今晚也早点睡。晚安。</p>
+      <div class="footer-meta">
+        <p>本站内容为睡眠行为调节科普，不构成医疗建议。若长期失眠或已影响白天生活，请及时就医。</p>
+        <p>© 2026 助眠老马</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
